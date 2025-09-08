@@ -1,0 +1,17 @@
+[{
+  "_id": {
+    "$oid": "68bc42b6f9e269db0ee5f77f"
+  },
+  "company": "Google",
+  "drive_date": {
+    "$date": "2020-10-25T00:00:00.000Z"
+  },
+  "student_ids": [
+    {
+      "$oid": "650f9c2fa8e3e9f5b4d8c111"
+    },
+    {
+      "$oid": "650f9c2fa8e3e9f5b4d8c222"
+    }
+  ]
+}]

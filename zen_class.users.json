@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c111"
+  },
+  "name": "Sakthiswari",
+  "email": "sakthi@gmail.com",
+  "batch": "B42WD"
+},
+{
+  "_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c222"
+  },
+  "name": "Priya",
+  "email": "priya@gmail.com",
+  "batch": "B42WD"
+},
+{
+  "_id": {
+    "$oid": "68beaf58f9e269db0ee5f7ba"
+  },
+  "name": "Sakthiswari",
+  "email": "sakthi@gmail.com",
+  "batch": "B42WD"
+}]

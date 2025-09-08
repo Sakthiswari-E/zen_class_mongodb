@@ -1,0 +1,27 @@
+[{
+  "_id": {
+    "$oid": "68bc4230f9e269db0ee5f77a"
+  },
+  "user_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c111"
+  },
+  "problems_solved": 120
+},
+{
+  "_id": {
+    "$oid": "68bd944ea366b9df34163bbd"
+  },
+  "user_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c111"
+  },
+  "problems_solved": 120
+},
+{
+  "_id": {
+    "$oid": "68bd944ea366b9df34163bbe"
+  },
+  "user_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c222"
+  },
+  "problems_solved": 95
+}]

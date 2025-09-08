@@ -1,0 +1,28 @@
+[{
+  "_id": {
+    "$oid": "68bc4302f9e269db0ee5f782"
+  },
+  "name": "John",
+  "mentee_count": 20
+},
+{
+  "_id": {
+    "$oid": "68bc4302f9e269db0ee5f783"
+  },
+  "name": "Priya",
+  "mentee_count": 10
+},
+{
+  "_id": {
+    "$oid": "68bc4302f9e269db0ee5f784"
+  },
+  "name": "Arun",
+  "mentee_count": 18
+},
+{
+  "_id": {
+    "$oid": "68bc4302f9e269db0ee5f785"
+  },
+  "name": "Meena",
+  "mentee_count": 25
+}]

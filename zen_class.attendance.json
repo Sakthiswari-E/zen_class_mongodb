@@ -1,0 +1,32 @@
+[{
+  "_id": {
+    "$oid": "68baf3abdd06b6ebff2f74ca"
+  },
+  "name": "Sakthiswari",
+  "email": "sakthi@gmail.com",
+  "batch": "B42WD"
+},
+{
+  "_id": {
+    "$oid": "68bd9499a366b9df34163bc1"
+  },
+  "user_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c111"
+  },
+  "date": {
+    "$date": "2020-10-20T00:00:00.000Z"
+  },
+  "status": "present"
+},
+{
+  "_id": {
+    "$oid": "68bd9499a366b9df34163bc2"
+  },
+  "user_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c222"
+  },
+  "date": {
+    "$date": "2020-10-20T00:00:00.000Z"
+  },
+  "status": "absent"
+}]

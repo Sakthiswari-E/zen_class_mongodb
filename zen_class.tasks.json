@@ -1,0 +1,78 @@
+[{
+  "_id": {
+    "$oid": "68bc43e2f9e269db0ee5f788"
+  },
+  "title": "HTML Basics Task",
+  "topic_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c333"
+  },
+  "user_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c111"
+  },
+  "submitted": true
+},
+{
+  "_id": {
+    "$oid": "68bc43e2f9e269db0ee5f789"
+  },
+  "title": "CSS Styling Task",
+  "topic_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c334"
+  },
+  "user_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c112"
+  },
+  "submitted": false
+},
+{
+  "_id": {
+    "$oid": "68bc43e2f9e269db0ee5f78a"
+  },
+  "title": "JavaScript Functions Task",
+  "topic_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c335"
+  },
+  "user_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c113"
+  },
+  "submitted": true
+},
+{
+  "_id": {
+    "$oid": "68bc43e2f9e269db0ee5f78b"
+  },
+  "title": "React Basics Task",
+  "topic_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c336"
+  },
+  "user_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c114"
+  },
+  "submitted": false
+},
+{
+  "_id": {
+    "$oid": "68bd948da366b9df34163bbf"
+  },
+  "title": "React Task",
+  "topic_id": {
+    "$oid": "68bc4bb2b759d557460c59ba"
+  },
+  "user_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c111"
+  },
+  "submitted": true
+},
+{
+  "_id": {
+    "$oid": "68bd948da366b9df34163bc0"
+  },
+  "title": "CSS Task",
+  "topic_id": {
+    "$oid": "68bc4bb2b759d557460c59bb"
+  },
+  "user_id": {
+    "$oid": "650f9c2fa8e3e9f5b4d8c222"
+  },
+  "submitted": false
+}]
